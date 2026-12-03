@@ -27,6 +27,9 @@
     "url": "https://github.com/nicobailon/pi-review-loop/issues"
   },
   "homepage": "https://github.com/nicobailon/pi-review-loop#readme",
+  "dependencies": {
+    "typebox": "^1.1.24"
+  },
   "pi": {
     "extensions": [
       "./index.ts"

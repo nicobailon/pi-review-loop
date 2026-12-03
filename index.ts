@@ -1,6 +1,6 @@
-import type { ExtensionAPI, ExtensionContext } from "@mariozechner/pi-coding-agent";
-import { Type } from "@sinclair/typebox";
-import { loadSettings, getReviewPrompt, type ReviewerLoopSettings, type ReviewPromptConfig } from "./settings.js";
+import type { ExtensionAPI, ExtensionContext } from "@earendil-works/pi-coding-agent";
+import { Type } from "typebox";
+import { loadSettings, getReviewPrompt, type ReviewerLoopSettings, type ReviewPromptConfig } from "./settings.ts";
 
 export default function (pi: ExtensionAPI) {
   let settings: ReviewerLoopSettings = loadSettings();

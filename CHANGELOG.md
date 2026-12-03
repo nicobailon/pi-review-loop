@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### Fixed
+- Migrated extension tool schemas from `@sinclair/typebox` to `typebox` 1.x so packaged installs follow Pi's current extension runtime contract.
+
+### Changed
+- Added `typebox` as a runtime dependency for packaged installs.
+
 ## [0.4.4] - 2026-04-14
 
 ### Changed
