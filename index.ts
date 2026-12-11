@@ -67,7 +67,15 @@ export default function (pi: ExtensionAPI) {
     customPromptSuffix = "";
     reviewBoundaryCount = -1;
     boundaryNeedsCapture = false;
-    if (ctx.hasUI) updateStatus(ctx);
+    try {
+      if (ctx.hasUI) updateStatus(ctx);
+    } catch (error) {
+      // A replaced session has no UI to clear. The next live start clears it.
+      if (!(error instanceof Error) ||
+          !error.message.startsWith("This extension ctx is stale after session replacement or reload.")) {
+        throw error;
+      }
+    }
   });
 
   pi.on("input", async (event, ctx) => {
